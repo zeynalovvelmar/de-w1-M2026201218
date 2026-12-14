@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated data files (never commit raw/converted datasets)
+*.csv
+*.jsonl
+*.parquet
+data/
+
+# Assignment PDF and local scratch files
+*.pdf
+.DS_Store
+Thumbs.db
